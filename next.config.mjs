@@ -1,5 +1,24 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/noor-ul-quran',
+        destination: 'https://www.noorullquran.com/',
+        permanent: true,
+      },
+      {
+        source: '/en/noor-ul-quran',
+        destination: 'https://www.noorullquran.com/',
+        permanent: true,
+      },
+      {
+        source: '/fa/noor-ul-quran',
+        destination: 'https://www.noorullquran.com/',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

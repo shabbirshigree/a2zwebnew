@@ -60,7 +60,7 @@ const SOCIAL_LINKS = [
 const MENU_CONFIG = [
   { key: "home", link: "/home", icon: FaHome },
   { key: "about", link: "/about", icon: FaUserAlt },
-  { key: "project", link: "/noor-ul-quran", icon: FaBookOpen },
+  { key: "project", link: "https://www.noorullquran.com/", icon: FaBookOpen, external: true },
   { key: "articles", link: "/article", icon: FaNewspaper },
   { key: "diplomatic", link: "/diplomatic-services", icon: FaHandshake },
   { key: "cultural", link: "/cultural", icon: FaLandmark },
@@ -451,13 +451,15 @@ export function HeroSlider() {
           ).map((item) => {
             const Icon = item.icon;
             const name = dict.menu[item.key];
-            const href =
-              item.key === "home"
-                ? getHomePath(locale)
-                : getLocalizedPath(item.link, locale);
-            const active = pathname === href;
+            const href = item.external
+              ? item.link
+              : item.key === "home"
+              ? getHomePath(locale)
+              : getLocalizedPath(item.link, locale);
+            const active = !item.external && pathname === href;
+            const LinkTag = item.external ? "a" : Link;
             return (
-              <Link
+              <LinkTag
                 key={item.key}
                 href={href}
                 className={`group relative flex ${isMobile ? "flex-col justify-center py-1 active:scale-105 active:bg-[#D4AF37] active:text-[#0b314d] active:z-50" : "flex-row px-3 py-1.5"
@@ -490,7 +492,7 @@ export function HeroSlider() {
                       }`}
                   />
                 )}
-              </Link>
+              </LinkTag>
             );
           })}
         </nav>
