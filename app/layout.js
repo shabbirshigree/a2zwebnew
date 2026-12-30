@@ -3,7 +3,6 @@ import { GoogleAnalytics } from '@next/third-parties/google';
 import "./globals.css";
 import FloatingButtons from './components/FloatingButtons';
 import LocaleProvider from './components/LocaleProvider';
-import SecurityLock from './components/SecurityLock';
 
 const naskh = Noto_Naskh_Arabic({
   subsets: ["arabic"],
@@ -111,7 +110,6 @@ export default function RootLayout({ children }) {
         className={`${naskh.variable} ${vazirmatn.variable} ${amiri.variable} ${kufi.variable} bg-gray-50 text-gray-800 font-sans antialiased`}
       >
         <LocaleProvider>
-          <SecurityLock />
           <FloatingButtons />
           <main>{children}</main>
           <GoogleAnalytics gaId="G-YSSSMV99G6" />

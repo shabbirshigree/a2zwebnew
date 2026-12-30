@@ -154,10 +154,10 @@ span[class*="Fa"],
   }
 }
 
-/* 🔴 پوری ویب سائٹ پر ٹیکسٹ سلیکٹ (Highlight) کرنے پر پابندی 🔴 */
+/* ✅ ٹیکسٹ سلیکٹ، رائٹ کلک اور کاپی کرنے کی اجازت فعال کر دی گئی ہے ✅ */
 body {
-  user-select: none;
-  -webkit-user-select: none;
+  user-select: text;
+  -webkit-user-select: text;
   background-color: #f9fafb;
 }
 
