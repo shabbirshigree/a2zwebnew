@@ -185,6 +185,25 @@ export const BOOKS_DATA = [
     ]
   },
   {
+    id: 'book-shabbir-profile',
+    title: 'شبیر احمد شگری (یک شخصیت همه‌جانبه)',
+    image: 'https://res.cloudinary.com/dtqrziupt/image/upload/pg_1/v1798783041/%D8%B4%D8%A8%DB%8C%D8%B1_%D8%A7%D8%AD%D9%85%D8%AF_%D8%B4%DA%AF%D8%B1%DB%8C_%D8%A7%DB%8C%DA%A9_%DA%BE%D9%85%DB%81_%DA%AF%DB%8C%D8%B1_%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA_orlyqe.png',
+    badge: 'کتابچه معرفی',
+    orientation: 'portrait',
+    descUrdu: `مروری بر ۴۵ سال خدمات علمی، ادبی، روزنامه‌نگاری، فرهنگی و قرآنی
+
+هدف اصلی از انتشار این کتابچه معرفی، آن است که خوانندگان، پژوهشگران، روزنامه‌نگاران، نهادهای فرهنگی و خیرخواهان امت که می‌خواهند با شخصیت و دستاوردهای برجسته حاجی شبیر احمد شگری آشنا شوند، اطلاعات معتبر، جامع و منظم را در یک مکان در اختیار داشته باشند. اینکه چگونه این سفر که از دره‌های سکردو و پشت میکروفون رادیو پاکستان آغاز شد، به لاهور و سپس محافل علمی، ادبی و فرهنگی بین‌المللی، بیست‌وپنج سال دیپلماسی فرهنگی در خانه فرهنگ ایران، تألیف ده کتاب ارزشمند، صدها ستون و مقاله مطبوعاتی و سرانجام نخستین «پروژه بصری نورالقرآن» در جهان رسید—تمامی این مراحل حاوی انگیزه و راهنمایی گران‌بها برای نسل جدید است.`,
+    actions: [
+      {
+        type: 'read',
+        label: 'کتاب را بخوانید',
+        url: 'https://res.cloudinary.com/dtqrziupt/image/upload/v1798783041/%D8%B4%D8%A8%DB%8C%D8%B1_%D8%A7%D8%AD%D9%85%D8%AF_%D8%B4%DA%AF%D8%B1%DB%8C_%D8%A7%DB%8C%DA%A9_%DA%BE%D9%85%DB%81_%DA%AF%DB%8C%D8%B1_%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA_orlyqe.pdf',
+        color: 'theme-read',
+        disabled: false
+      }
+    ]
+  },
+  {
     id: 'shakh-e-nabaat',
     title: 'شاخ نبات (بخش اول و دوم)',
     image: 'https://res.cloudinary.com/dtqrziupt/image/upload/v1773673146/0125d4e5-ab4f-43f0-961b-b05c3cd8b420.png',

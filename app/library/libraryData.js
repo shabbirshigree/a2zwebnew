@@ -197,6 +197,26 @@ export const BOOKS_DATA = [
     ]
   },
   {
+    id: 'book-shabbir-profile',
+    title: 'شبیر احمد شگری (ایک ہمہ گیر شخصیت)',
+    englishTitle: 'Shabbir Ahmed Shigri (A Multifaceted Personality)',
+    image: 'https://res.cloudinary.com/dtqrziupt/image/upload/pg_1/v1798783041/%D8%B4%D8%A8%DB%8C%D8%B1_%D8%A7%D8%AD%D9%85%D8%AF_%D8%B4%DA%AF%D8%B1%DB%8C_%D8%A7%DB%8C%DA%A9_%DA%BE%D9%85%DB%81_%DA%AF%DB%8C%D8%B1_%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA_orlyqe.png',
+    badge: 'تعارفی کتابچہ',
+    orientation: 'portrait',
+    descUrdu: `45 سالہ علمی، ادبی، صحافتی، فرہنگی اور قرآنی خدمات کا جائزہ
+
+اس تعارفی کتابچے کی اشاعت کا بنیادی مقصد یہ ہے کہ جو قارئین، محققین، صحافی، ثقافتی ادارے یا خیر خواہانِ امت حاجی شبیر احمد شگری کی شخصیت اور ان کے کارہائے نمایاں سے آگاہی حاصل کرنا چاہتے ہیں، انہیں ایک ہی جگہ مستند، جامع اور مرتب معلومات میسر آ سکیں۔ سکردو کی وادیوں میں ریڈیو پاکستان کے مائیکروفون سے شروع ہونے والا یہ سفر کس طرح لاہور اور پھر بین الاقوامی علمی، ادبی و فرہنگی حلقوں، خانہ فرہنگ ایران کی پچیس سالہ ثقافتی سفارت کاری، دس قیمتی کتب کی تصنیف، سینکڑوں صحافتی کالمز اور بالآخر دنیا کے پہلے "نورالقرآن ویژول پروجیکٹ" تک پہنچا—یہ تمام مراحل اپنے اندر نئی نسل کے لیے حوصلے اور رہنمائی کا بیش بہا سامان رکھتے ہیں۔`,
+    actions: [
+      {
+        type: 'read',
+        label: 'کتاب پڑھیں',
+        url: 'https://res.cloudinary.com/dtqrziupt/image/upload/v1798783041/%D8%B4%D8%A8%DB%8C%D8%B1_%D8%A7%D8%AD%D9%85%D8%AF_%D8%B4%DA%AF%D8%B1%DB%8C_%D8%A7%DB%8C%DA%A9_%DA%BE%D9%85%DB%81_%DA%AF%DB%8C%D8%B1_%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA_orlyqe.pdf',
+        color: 'theme-read',
+        disabled: false
+      }
+    ]
+  },
+  {
     id: 'shakh-e-nabaat',
     title: 'شاخ نبات(حصہ اول و دوم)',
     englishTitle: 'Shakh Nabat (Part 1 & 2)',

@@ -218,6 +218,29 @@ Edit and Design: Hajji Shabbir Ahmed Shigri`,
     ]
   },
   {
+    id: 'book-shabbir-profile',
+    title: 'Shabbir Ahmed Shigri (A Multifaceted Personality)',
+    englishTitle: 'Shabbir Ahmed Shigri (A Multifaceted Personality)',
+    image: 'https://res.cloudinary.com/dtqrziupt/image/upload/pg_1/v1798783041/%D8%B4%D8%A8%DB%8C%D8%B1_%D8%A7%D8%AD%D9%85%D8%AF_%D8%B4%DA%AF%D8%B1%DB%8C_%D8%A7%DB%8C%DA%A9_%DA%BE%D9%85%DB%81_%DA%AF%DB%8C%D8%B1_%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA_orlyqe.png',
+    badge: 'INTRODUCTORY BOOKLET',
+    orientation: 'portrait',
+    descUrdu: `45 سالہ علمی، ادبی، صحافتی، فرہنگی اور قرآنی خدمات کا جائزہ
+
+اس تعارفی کتابچے کی اشاعت کا بنیادی مقصد یہ ہے کہ جو قارئین، محققین، صحافی، ثقافتی ادارے یا خیر خواہانِ امت حاجی شبیر احمد شگری کی شخصیت اور ان کے کارہائے نمایاں سے آگاہی حاصل کرنا چاہتے ہیں، انہیں ایک ہی جگہ مستند، جامع اور مرتب معلومات میسر آ سکیں۔ سکردو کی وادیوں میں ریڈیو پاکستان کے مائیکروفون سے شروع ہونے والا یہ سفر کس طرح لاہور اور پھر بین الاقوامی علمی، ادبی و فرہنگی حلقوں، خانہ فرہنگ ایران کی پچیس سالہ ثقافتی سفارت کاری، دس قیمتی کتب کی تصنیف، سینکڑوں صحافتی کالمز اور بالآخر دنیا کے پہلے "نورالقرآن ویژول پروجیکٹ" تک پہنچا—یہ تمام مراحل اپنے اندر نئی نسل کے لیے حوصلے اور رہنمائی کا بیش بہا سامان رکھتے ہیں۔`,
+    descEn: `An Overview of 45 Years of Academic, Literary, Journalistic, Cultural, and Quranic Services
+
+The primary purpose of publishing this introductory booklet is to provide readers, researchers, journalists, cultural institutions, and well-wishers of the Ummah who wish to learn about Hajji Shabbir Ahmed Shigri's personality and notable achievements with authentic, comprehensive, and well-organized information in one place. From starting in the valleys of Skardu behind the Radio Pakistan microphone to reaching Lahore and international academic, literary, and cultural circles—25 years of cultural diplomacy at Khanah Farhang Iran, authoring ten valuable books, writing hundreds of journalistic columns, and ultimately creating the world's first "Noor-ul-Quran Visual Project"—every stage of this journey holds immense inspiration and guidance for the new generation.`,
+    actions: [
+      {
+        type: 'read',
+        label: 'Read Book',
+        url: 'https://res.cloudinary.com/dtqrziupt/image/upload/v1798783041/%D8%B4%D8%A8%DB%8C%D8%B1_%D8%A7%D8%AD%D9%85%D8%AF_%D8%B4%DA%AF%D8%B1%DB%8C_%D8%A7%DB%8C%DA%A9_%DA%BE%D9%85%DB%81_%DA%AF%DB%8C%D8%B1_%D8%B4%D8%AE%D8%B5%DB%8C%D8%AA_orlyqe.pdf',
+        color: 'theme-read',
+        disabled: false
+      }
+    ]
+  },
+  {
     id: 'shakh-e-nabaat',
     title: 'Shakh Nabat (Part 1 & 2)',
     englishTitle: 'Shakh Nabat (Part 1 & 2)',
